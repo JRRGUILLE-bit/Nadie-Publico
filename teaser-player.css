@@ -1,0 +1,23 @@
+.video-frame:has(.teaser-player) {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  overflow: visible;
+}
+.teaser-player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #100e0b;
+  object-fit: contain;
+  border: 1px solid rgba(218, 187, 135, .28);
+}
+.teaser-status, .teaser-fallback {
+  margin: .65rem 0;
+  font: .95rem/1.5 system-ui, sans-serif;
+}
+.teaser-status { color: #c4b69d; }
+.teaser-fallback a {
+  color: #d9b578;
+  text-underline-offset: .2em;
+}
