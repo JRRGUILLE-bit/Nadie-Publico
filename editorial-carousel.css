@@ -102,3 +102,11 @@ body .about-card--project, body .about-card--project .project-copy {
 body .about-card--project .project-copy { background: #201910; }
 body .about-carousel__viewport { touch-action: pan-y; }
 body .about-card .project-tagline { line-height: 1.12; }
+body .about-card .file-shortcut {
+  align-self: flex-start;
+  margin-top: .65rem;
+  font: .85rem/1.4 "Lekton", "Courier New", monospace;
+  color: #e2c58f;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
