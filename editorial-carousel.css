@@ -1,0 +1,94 @@
+/* Lectura y navegación del expediente de portada */
+body.about-open .about-carousel {
+  background: rgba(10, 7, 4, .64);
+}
+body .about-carousel__frame {
+  width: min(94vw, 960px);
+  height: min(90svh, 760px);
+  max-height: 94svh;
+  grid-template-rows: auto minmax(0, 1fr) auto auto;
+  gap: .65rem;
+}
+body .about-carousel__viewport { min-height: 0 !important; }
+body .about-card {
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-color: rgba(218, 187, 135, .4);
+  scrollbar-width: thin;
+  scrollbar-color: #826b47 #201911;
+  padding: clamp(1rem, 3vw, 2.25rem);
+}
+body .about-card p, body .about-card li {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.55;
+}
+body .about-card h2 {
+  letter-spacing: .045em;
+}
+body .about-carousel__eyebrow {
+  border: 0;
+  border-bottom: 1px solid rgba(218, 187, 135, .35);
+  padding: .35rem 0;
+  opacity: 1;
+}
+body .about-carousel__controls {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: .4rem;
+}
+body .about-carousel__dots {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: .2rem;
+}
+body .about-carousel__dot {
+  min-height: 2.5rem;
+  font: .72rem/1.15 "Lekton", "Courier New", monospace;
+  padding: .3rem .1rem;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+body .about-carousel__dot.is-active {
+  border-bottom-color: #d9b578;
+  color: #f4e6c8;
+  background: rgba(217,181,120,.12);
+}
+body .about-carousel__arrow, body .about-carousel__back {
+  min-height: 2.5rem;
+  box-shadow: none;
+}
+body .about-carousel__back { justify-self: end; }
+body .about-carousel button:focus-visible {
+  outline: 2px solid #e6c78c;
+  outline-offset: 2px;
+}
+@media (max-width: 760px) {
+  body .about-carousel { padding: .5rem; }
+  body .about-carousel__frame {
+    width: 100%;
+    height: calc(100svh - 1rem);
+    gap: .35rem;
+  }
+  body .about-carousel__dots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  body .about-carousel__dot { min-height: 2.1rem; font-size: .66rem; }
+  body .about-carousel__arrow { width: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body .about-card, body .about-carousel, body .about-carousel__frame {
+    transition: none;
+  }
+}
+/* El póster permanece dentro de la portada, detrás del video. */
+.splash { isolation: isolate; }
+body.video-blocked .background-video { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .splash .image-fallback { z-index: 0; }
+}
+body.about-open .language-suggestion { visibility: hidden; }
+body .about-card { overflow-x: hidden; transform: none; }
+body .about-card .project-tagline { font-family: "Special Elite", "Courier New", monospace; }
+body .about-card--project, body .about-card--project .project-copy {
+  background-color: #201910;
+}
+body .about-card--project .project-copy { background: #201910; }
+body .about-carousel__viewport { touch-action: pan-y; }
+body .about-card .project-tagline { line-height: 1.12; }
