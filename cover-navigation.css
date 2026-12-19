@@ -177,3 +177,18 @@ body .contact-links > .contact-link--teaser > .teaser-link-label {
   font-weight: 400 !important;
   text-align: left !important;
 }
+/* Acceso directo al expediente desde la portada. */
+body .contact-links > .cover-dossier-link {
+  grid-column: 1 / -1;
+  justify-self: center;
+  padding: .15rem .65rem;
+  color: #e2c58f;
+  font: .85rem/1.35 "Lekton", "Courier New", monospace;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (min-width: 721px) and (max-height: 600px) {
+  body .plate--coproduction {
+    bottom: calc(var(--nav-height, 5rem) + 2.5rem);
+  }
+}
