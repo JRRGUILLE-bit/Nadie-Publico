@@ -71,6 +71,16 @@ body .about-carousel button:focus-visible {
   body .about-carousel__dots { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   body .about-carousel__dot { min-height: 2.1rem; font-size: .66rem; }
   body .about-carousel__arrow { width: 2rem; }
+  body .about-carousel__current {
+    display: block;
+    grid-column: 1 / -1;
+    min-width: 0;
+    overflow: visible;
+    text-overflow: clip;
+    white-space: normal;
+    text-align: center;
+    padding: .25rem .15rem;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
   body .about-card, body .about-carousel, body .about-carousel__frame {
