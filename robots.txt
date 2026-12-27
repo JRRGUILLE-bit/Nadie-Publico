@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jrrguille-bit.github.io/Nadie-Publico/sitemap.xml
+Sitemap: https://portfolios.tail14416e.ts.net/Nadie-Publico/sitemap.xml
