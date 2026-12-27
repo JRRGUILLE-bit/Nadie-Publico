@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolios.tail14416e.ts.net/Nadie-Publico/sitemap.xml
