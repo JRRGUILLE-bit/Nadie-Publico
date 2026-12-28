@@ -192,3 +192,5 @@ body .contact-links > .cover-dossier-link {
     bottom: calc(var(--nav-height, 5rem) + 2.5rem);
   }
 }
+
+.contact-links .contact-link picture { display: contents; } .contact-link picture source {display:none!important}
